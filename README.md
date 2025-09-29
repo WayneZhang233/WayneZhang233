@@ -12,7 +12,7 @@ I specialize in backend software and web development, also with full-stack exper
 
 I am open to SDE opportunities in Tokyo :)
 
-## 🚀 Technical Skills
+## Technical Skills
 
 ### Back-End
 
@@ -52,7 +52,7 @@ I am open to SDE opportunities in Tokyo :)
 ![Nginx](https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
 
-## 🗣️ Languages
+## Languages
 
 - **English**: Working Proficiency (IELTS 7.5, GRE 330)
 - **Mandarin Chinese**: Native
